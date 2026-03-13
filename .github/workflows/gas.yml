@@ -1,0 +1,7 @@
+name: Verifikasi
+on: workflow_dispatch
+jobs:
+  link:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "https://signup.billions.network/verify-agent?github=dawalla28"
